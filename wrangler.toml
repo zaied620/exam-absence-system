@@ -1,0 +1,13 @@
+name = "exam-absence-system"
+main = "worker.js"
+compatibility_date = "2026-12-17"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "exam-absence-db"
+database_id = "ضع-الـ-ID-هنا"
